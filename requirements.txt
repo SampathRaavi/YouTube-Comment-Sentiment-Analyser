@@ -1,0 +1,2 @@
+groq==1.4.0
+youtube-comment-downloader==0.1.78
